@@ -205,7 +205,8 @@ a:visited {
 
 /* 註釋類 - 2026/11/04新增 */
 p.noteTitle,
-p.commentTitle {
+p.commentTitle,     
+p.annotationTitle {
     /* font-weight: bold; */
     text-align: center;
     background-color: lightblue;
@@ -214,7 +215,9 @@ p.commentTitle {
 p.note,
 p.noteTitle,
 p.comment,
-p.commentTitle {
+p.commentTitle,
+p.annotation,
+p.annotationTitle {
     text-indent: 0;
 }
 
