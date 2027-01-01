@@ -204,12 +204,15 @@ a:visited {
 }
 
 /* 註釋類 - 2026/11/04新增 */
+p.noteTitle,
 p.commentTitle {
     /* font-weight: bold; */
     text-align: center;
     background-color: lightblue;
 }
 
+p.note,
+p.noteTitle,
 p.comment,
 p.commentTitle {
     text-indent: 0;
